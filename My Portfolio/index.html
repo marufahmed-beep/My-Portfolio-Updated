@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maruf Ahamed - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS CSS for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-50 text-gray-800;
+        }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            @apply bg-gray-100 rounded-full;
+        }
+        ::-webkit-scrollbar-thumb {
+            @apply bg-indigo-300 rounded-full;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            @apply bg-indigo-400;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center flex-wrap">
+            <a href="#" class="text-2xl font-bold text-indigo-600 rounded-lg p-2 hover:bg-indigo-50 transition duration-300 ease-in-out">Maruf Ahamed</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">About</a>
+                <a href="#experience" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">Experience</a>
+                <a href="#skills" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">Skills</a>
+                <a href="#education" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">Education</a>
+                <a href="#projects" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 font-medium px-3 py-2 rounded-lg hover:bg-gray-100 transition duration-300 ease-in-out">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition duration-300 ease-in-out">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-white bg-opacity-95 z-40 flex flex-col items-center justify-center space-y-8">
+            <button id="close-mobile-menu" class="absolute top-4 right-4 p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition duration-300 ease-in-out">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="#about" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a>
+            <a href="#experience" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Experience</a>
+            <a href="#skills" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Skills</a>
+            <a href="#education" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Education</a>
+            <a href="#projects" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Projects</a>
+            <a href="#contact" class="text-gray-800 text-3xl font-medium py-3 hover:text-indigo-600 transition duration-300 ease-in-out" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative bg-gradient-to-r from-indigo-500 to-purple-600 text-white py-20 md:py-32 overflow-hidden rounded-b-lg shadow-xl">
+        <div class="container mx-auto text-center relative z-10 px-4">
+            <img src="https://placehold.co/160x160/4A90E2/FFFFFF?text=PROFILE" alt="Your Profile Picture" class="w-40 h-40 rounded-full mx-auto mb-6 border-4 border-white shadow-lg object-cover transition duration-300 ease-in-out transform hover:scale-105" data-aos="zoom-in">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight" data-aos="fade-up" data-aos-delay="100">Hi, I'm <span class="text-yellow-300">Maruf Ahamed</span></h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90" data-aos="fade-up" data-aos-delay="200">Driven, innovative, and technologically adept.</p>
+            <a href="#projects" class="inline-block bg-white text-indigo-700 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-indigo-100 transition duration-300 ease-in-out transform hover:scale-105" data-aos="fade-up" data-aos-delay="300">View My Work</a>
+        </div>
+        <!-- Abstract Shapes for Background -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 left-0 w-64 h-64 bg-white opacity-5 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-80 h-80 bg-white opacity-5 rounded-full translate-x-1/2 translate-y-1/2"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+                <div class="md:w-1/2 lg:w-2/5" data-aos="fade-right">
+                    <img src="https://placehold.co/500x350/9B59B6/FFFFFF?text=ABOUT+ME+ILLUSTRATION" alt="About Me Illustration" class="rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1">
+                </div>
+                <div class="md:w-1/2 lg:w-3/5 text-lg leading-relaxed text-gray-700" data-aos="fade-left">
+                    <div id="about-me-content">
+                        <p class="mb-4">Hello! I'm Maruf Ahamed, a dedicated and tech-savvy individual with a Diploma in Computer Science Engineering. I am actively searching for a challenging role at a progressive organization that offers immense growth opportunities, where I can implement my advanced knowledge and skills to contribute to the success of the organization.</p>
+                        <p class="mb-4">My background includes experience as an Inventory Officer, where I excelled in preparing, maintaining, and reconciling digital stock reports, monitoring stock levels with data-driven analysis, and creating automated Excel templates to improve efficiency. I am committed to continuous self-improvement and possess strong communication, interpersonal, and problem-solving skills.</p>
+                        <p>I am a quick learner with well-developed time management abilities, capable of multitasking effectively. I also have sound presentation skills and good planning, organizing, and monitoring skills, along with good typing speed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 md:py-24 bg-gray-100 rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Experience</h2>
+            <div class="grid grid-cols-1 md:grid-cols-1 gap-8">
+                <!-- Experience Item 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-2">Inventory Officer</h3>
+                    <p class="text-gray-800 font-medium mb-1">Gildan Activewear Bangladesh Limited</p>
+                    <p class="text-gray-600 text-sm mb-3">Palashbari, Ashulia, Savar, Dhaka | July 2024 – Present</p>
+                    <ul class="list-disc pl-5 text-gray-700 leading-relaxed">
+                        <li>Prepared, maintained, and reconciled digital stock reports using Excel & company ERP, ensuring data accuracy and up-to-date records.</li>
+                        <li>Monitored stock levels with data-driven analysis to optimize storage space and prevent shortages.</li>
+                        <li>Created automated Excel templates for faster report generation, reducing reporting time by 30%.</li>
+                        <li>Collaborated with cross-functional teams to resolve discrepancies using digital documentation and online tracking tools.</li>
+                        <li>**Achievement:** Successfully reduced inventory data mismatches within 3 months by improving data entry and verification processes.</li>
+                    </ul>
+                </div>
+                <!-- Add more experience items here if you have them -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 md:py-24 bg-white rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">My Skills</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skill Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-4 flex items-center">
+                        <svg class="w-7 h-7 mr-3 text-blue-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-1 14H5V8h14v10zm-12-6h8v2h-8v-2zm0-4h8v2h-8V8z"></path></svg>
+                        Computer Skills
+                    </h3>
+                    <ul class="list-disc pl-5 text-gray-700 leading-relaxed">
+                        <li>Operating Systems: Windows, MacOS, Cloud Storage (Google Drive, Dropbox)</li>
+                        <li>Office Productivity Tools: Microsoft Office (Word, Excel, PowerPoint, Outlook)</li>
+                        <li>Graphic Design & Editing: Adobe Photoshop, Adobe Illustrator, Filmora, Canva, Capcut</li>
+                        <li>File Editing & Management: Adobe Acrobat, Foxit Phantom, PDF Xchange Editor</li>
+                        <li>Email & Communication: Gmail, Yahoo, Outlook, Google Sheets</li>
+                    </ul>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-4 flex items-center">
+                        <svg class="w-7 h-7 mr-3 text-green-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"></path></svg>
+                        Key Abilities
+                    </h3>
+                    <ul class="list-disc pl-5 text-gray-700 leading-relaxed">
+                        <li>Excellent communication, interpersonal skills, and problem-solving skills</li>
+                        <li>Sound presentation skills and good planning, organizing and monitoring skills</li>
+                        <li>Well-developed time management skills with the ability to perform multitasking</li>
+                        <li>Innovative, quick learner, and committed to continuous self-improvement</li>
+                        <li>Good quality of typing speed</li>
+                    </ul>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl font-semibold text-indigo-700 mb-4 flex items-center">
+                        <svg class="w-7 h-7 mr-3 text-red-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11 17h2v-6h-2v6zm5-12h-1V3h-2v2H9V3H7v2H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 14H6V9h12v10z"></path></svg>
+                        Languages
+                    </h3>
+                    <ul class="list-disc pl-5 text-gray-700 leading-relaxed">
+                        <li>Bangla: Native (Fluent in Oral & Written)</li>
+                        <li>English: Proficient (Fluent in Oral & Written)</li>
+                        <li>Hindi: Elementary (Oral & Listening)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 md:py-24 bg-gray-100 rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Education Item 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">BSc in Computer Science & Engineering</h3>
+                    <p class="text-indigo-600 font-medium mb-1">World University Of Bangladesh, Dhaka</p>
+                    <p class="text-gray-700 mb-3">2025 (Ongoing)</p>
+                </div>
+                <!-- Education Item 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">Diploma in Computer Science & Technology</h3>
+                    <p class="text-indigo-600 font-medium mb-1">Saic Institute Of Management & Technology, Dhaka</p>
+                    <p class="text-gray-700 mb-3">2022 | CGPA: 3.59 out of 4.00</p>
+                </div>
+                <!-- Education Item 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-200" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">Secondary School Certificate (Commerce)</h3>
+                    <p class="text-indigo-600 font-medium mb-1">Palashbari Hazi Joynuddin School & College</p>
+                    <p class="text-700 mb-3">2018 | GPA: 3.67 out of 5.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 md:py-24 bg-white rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">My Projects</h2>
+            <p class="text-lg text-gray-700 text-center mb-8">
+                This section currently contains placeholder projects. You can replace these with your actual web development or computer science-related projects!
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 (Placeholder) -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://placehold.co/600x400/FF5733/FFFFFF?text=PROJECT+ONE" alt="Project 1 Thumbnail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Web Application for Data Management</h3>
+                        <p class="text-gray-700 mb-4">Developed a web application to streamline data entry and reporting, improving efficiency for a local business.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 text-sm font-medium px-2.5 py-0.5 rounded-full">HTML</span>
+                            <span class="bg-green-100 text-green-800 text-sm font-medium px-2.5 py-0.5 rounded-full">CSS</span>
+                            <span class="bg-yellow-100 text-yellow-800 text-sm font-medium px-2.5 py-0.5 rounded-full">JavaScript</span>
+                        </div>
+                        <a href="#" target="_blank" class="inline-block bg-indigo-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-indigo-700 transition duration-300 ease-in-out">View Project</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 (Placeholder) -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://placehold.co/600x400/33FF57/FFFFFF?text=PROJECT+TWO" alt="Project 2 Thumbnail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Interactive Dashboard Design</h3>
+                        <p class="text-gray-700 mb-4">Designed and prototyped an interactive dashboard for visualizing inventory data, focusing on user experience.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Figma</span>
+                            <span class="bg-red-100 text-red-800 text-sm font-medium px-2.5 py-0.5 rounded-full">UI/UX</span>
+                            <span class="bg-gray-100 text-gray-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Canva</span>
+                        </div>
+                        <a href="#" target="_blank" class="inline-block bg-indigo-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-indigo-700 transition duration-300 ease-in-out">View Project</a>
+                    </div>
+                </div>
+                <!-- Project Card 3 (Placeholder) -->
+                <div class="bg-gray-50 rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://placehold.co/600x400/3357FF/FFFFFF?text=PROJECT+THREE" alt="Project 3 Thumbnail" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-2">Simple Website for Local Business</h3>
+                        <p class="text-gray-700 mb-4">Created a foundational website for a small local business, including essential information and contact details.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-teal-100 text-teal-800 text-sm font-medium px-2.5 py-0.5 rounded-full">HTML</span>
+                            <span class="bg-indigo-100 text-indigo-800 text-sm font-medium px-2.5 py-0.5 rounded-full">CSS</span>
+                            <span class="bg-pink-100 text-pink-800 text-sm font-medium px-2.5 py-0.5 rounded-full">Responsive Design</span>
+                        </div>
+                        <a href="#" target="_blank" class="inline-block bg-indigo-600 text-white font-semibold py-2 px-5 rounded-full hover:bg-indigo-700 transition duration-300 ease-in-out">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-gray-100 rounded-lg shadow-md mx-auto my-8 max-w-7xl px-4" data-aos="fade-up">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12">Get In Touch</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-2xl mx-auto">
+                I'm always open to new opportunities, collaborations, and interesting projects. Feel free to reach out!
+            </p>
+            <div class="max-w-md mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200" data-aos="zoom-in" data-aos-delay="100">
+                <form action="YOUR_FORM_SUBMISSION_ENDPOINT" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-left text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm transition duration-300 ease-in-out" placeholder="Your Name" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-left text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm transition duration-300 ease-in-out" placeholder="your.email@example.com" value="marufcmt0@gmail.com" required>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-left text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="5" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm transition duration-300 ease-in-out" placeholder="Hi Maruf, I'd like to discuss a project..." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 ease-in-out transform hover:scale-105">Send Message</button>
+                </form>
+            </div>
+            <div class="flex flex-col items-center space-y-2 mt-10" data-aos="fade-up" data-aos-delay="200">
+                <a href="mailto:marufcmt0@gmail.com" class="text-gray-600 hover:text-indigo-600 transition duration-300 ease-in-out flex items-center">
+                    <svg class="w-8 h-8 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+                    <span>marufcmt0@gmail.com</span>
+                </a>
+                <p class="text-gray-600 flex items-center">
+                    <svg class="w-8 h-8 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.32.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.74 21 3 13.26 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"></path></svg>
+                    Phone: +8801954575571
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white p-6 text-center rounded-t-lg shadow-inner">
+        <div class="container mx-auto">
+            <p>&copy; 2025 Maruf Ahamed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800, // values from 0 to 3000, with step 50ms
+            once: true,    // whether animation should happen only once - while scrolling down
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMobileMenuButton = document.getElementById('close-mobile-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
